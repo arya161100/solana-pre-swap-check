@@ -1,5 +1,8 @@
 # Pre-Swap Token Check — Long Tail (Consumer Apps)
 
+
+**Live demo:** https://pre-swap-check-production.up.railway.app
+
 Paste a Solana token address, get a plain-language safety verdict **before you
 buy**: liquidity depth, mint/freeze authority, holder concentration, pool age
 and sell pressure — one clear answer (safety score 0–100 + verdict), with every
